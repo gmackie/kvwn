@@ -1,0 +1,46 @@
+{
+ "success": true,
+ "errors": [],
+ "messages": [],
+ "result": {
+  "calculations": [
+   {
+    "alias": "count",
+    "calculation": "count",
+    "aggregates": [
+     {
+      "value": 12,
+      "count": 12,
+      "groups": [
+       {
+        "key": "$metadata.error",
+        "value": "TypeError: Cannot read properties of undefined (reading 'total')"
+       }
+      ]
+     },
+     {
+      "value": 3,
+      "count": 3,
+      "groups": [
+       {
+        "key": "$metadata.error",
+        "value": "Error: upstream timeout after 10000ms"
+       }
+      ]
+     },
+     {
+      "value": 2,
+      "count": 2,
+      "groups": [
+       {
+        "key": "$metadata.error",
+        "value": ""
+       }
+      ]
+     }
+    ],
+    "series": []
+   }
+  ]
+ }
+}

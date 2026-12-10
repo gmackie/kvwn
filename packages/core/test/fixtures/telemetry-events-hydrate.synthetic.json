@@ -1,0 +1,52 @@
+{
+ "success": true,
+ "errors": [],
+ "messages": [],
+ "result": {
+  "events": {
+   "events": [
+    {
+     "dataset": "cloudflare-workers",
+     "timestamp": 1788952699996,
+     "$metadata": {
+      "id": "01K4E5B799996",
+      "requestId": "e5b7a3c6d8f9e0a1",
+      "service": "demo-shop",
+      "type": "cf-worker-event",
+      "level": "info",
+      "message": "GET https://demo-shop.example.com/health",
+      "account": "acc_test",
+      "region": "wnam",
+      "statusCode": 200,
+      "duration": 2
+     },
+     "$workers": {
+      "scriptName": "demo-shop",
+      "eventType": "fetch",
+      "requestId": "e5b7a3c6d8f9e0a1",
+      "outcome": "ok",
+      "wallTimeMs": 2,
+      "cpuTimeMs": 1,
+      "event": {
+       "request": {
+        "url": "https://demo-shop.example.com/health",
+        "method": "GET",
+        "path": "/health"
+       },
+       "response": {
+        "status": 200
+       }
+      },
+      "scriptVersion": {
+       "id": "6f2c1b8e-0000-4000-8000-00000000abcd"
+      },
+      "entrypoint": "default",
+      "truncated": false,
+      "executionModel": "stateless"
+     }
+    }
+   ],
+   "count": 1
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "success": true,
+ "errors": [],
+ "messages": [],
+ "result": {
+  "calculations": [
+   {
+    "alias": "requests",
+    "calculation": "count",
+    "aggregates": [
+     {
+      "value": 1840,
+      "count": 1840,
+      "groups": [
+       {
+        "key": "$metadata.service",
+        "value": "demo-shop"
+       }
+      ]
+     },
+     {
+      "value": 320,
+      "count": 320,
+      "groups": [
+       {
+        "key": "$metadata.service",
+        "value": "example-store-web"
+       }
+      ]
+     },
+     {
+      "value": 5,
+      "count": 5,
+      "groups": [
+       {
+        "key": "$metadata.service",
+        "value": "kumo"
+       }
+      ]
+     }
+    ],
+    "series": []
+   },
+   {
+    "alias": "p99",
+    "calculation": "p99",
+    "aggregates": [
+     {
+      "value": 412.5,
+      "count": 1840,
+      "groups": [
+       {
+        "key": "$metadata.service",
+        "value": "demo-shop"
+       }
+      ]
+     },
+     {
+      "value": 98,
+      "count": 320,
+      "groups": [
+       {
+        "key": "$metadata.service",
+        "value": "example-store-web"
+       }
+      ]
+     },
+     {
+      "value": 7,
+      "count": 5,
+      "groups": [
+       {
+        "key": "$metadata.service",
+        "value": "kumo"
+       }
+      ]
+     }
+    ],
+    "series": []
+   }
+  ]
+ }
+}

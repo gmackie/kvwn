@@ -1,0 +1,475 @@
+{
+  "success": true,
+  "errors": [],
+  "messages": [],
+  "result": {
+    "events": {
+      "events": [
+        {
+          "source": {
+            "message": "probe request",
+            "path": "/boom"
+          },
+          "dataset": "cloudflare-workers",
+          "timestamp": 1767308037391,
+          "$workers": {
+            "truncated": false,
+            "scriptName": "example-error-probe",
+            "scriptVersion": {
+              "id": "a1101020-0000-4000-8000-000000000001"
+            },
+            "eventType": "fetch",
+            "executionModel": "stateless",
+            "requestId": "00000000000000000000000000000014",
+            "event": {
+              "request": {
+                "method": "GET",
+                "url": "https://error-probe.example.com/boom",
+                "path": "/boom"
+              }
+            },
+            "traceId": "00000000000000000000000000000034",
+            "spanId": "000000000000003d"
+          },
+          "$metadata": {
+            "id": "01M26889KQ0000000000000001",
+            "requestId": "00000000000000000000000000000014",
+            "rayId": "0000000000000032",
+            "traceId": "00000000000000000000000000000034",
+            "spanId": "000000000000003d",
+            "trigger": "GET /boom",
+            "service": "example-error-probe",
+            "message": "probe request",
+            "account": "acc_test",
+            "type": "cf-worker",
+            "origin": "fetch"
+          }
+        },
+        {
+          "source": {
+            "level": "error",
+            "message": "GET https://error-probe.example.com/boom"
+          },
+          "dataset": "cloudflare-workers",
+          "timestamp": 1767308037325,
+          "$workers": {
+            "truncated": false,
+            "event": {
+              "request": {
+                "cf": {
+                  "colo": "ATL",
+                  "country": "US",
+                  "httpProtocol": "HTTP/2"
+                },
+                "headers": {
+                  "user-agent": "kvwn-test"
+                },
+                "method": "GET",
+                "url": "https://error-probe.example.com/boom"
+              },
+              "path": "/boom",
+              "response": {
+                "status": 500
+              }
+            },
+            "scriptName": "example-error-probe",
+            "scriptVersion": {
+              "id": "a1101020-0000-4000-8000-000000000001"
+            },
+            "eventType": "fetch",
+            "executionModel": "stateless",
+            "requestId": "00000000000000000000000000000002",
+            "traceId": "0000000000000000000000000000001a",
+            "outcome": "exception",
+            "wallTimeMs": 0,
+            "cpuTimeMs": 0
+          },
+          "$metadata": {
+            "id": "01M26889HN0000000000000004",
+            "requestId": "00000000000000000000000000000002",
+            "rayId": "0000000000000031",
+            "traceId": "0000000000000000000000000000001a",
+            "trigger": "GET /boom",
+            "service": "example-error-probe",
+            "level": "error",
+            "error": "GET https://error-probe.example.com/boom",
+            "message": "GET https://error-probe.example.com/boom",
+            "account": "acc_test",
+            "type": "cf-worker-event",
+            "origin": "fetch"
+          }
+        },
+        {
+          "source": {
+            "message": "Cannot read properties of undefined (reading 'total')",
+            "exception": {
+              "name": "TypeError",
+              "stack": "    at inner (index.js:8:18)\n    at Object.fetch (index.js:22:42)",
+              "timestamp": 1767308037325
+            }
+          },
+          "dataset": "cloudflare-workers",
+          "timestamp": 1767308037325,
+          "$workers": {
+            "truncated": false,
+            "scriptName": "example-error-probe",
+            "scriptVersion": {
+              "id": "a1101020-0000-4000-8000-000000000001"
+            },
+            "eventType": "fetch",
+            "executionModel": "stateless",
+            "requestId": "00000000000000000000000000000002",
+            "event": {
+              "request": {
+                "method": "GET",
+                "url": "https://error-probe.example.com/boom",
+                "path": "/boom"
+              }
+            },
+            "traceId": "0000000000000000000000000000001a",
+            "spanId": "0000000000000015"
+          },
+          "$metadata": {
+            "id": "01M26889HN0000000000000002",
+            "requestId": "00000000000000000000000000000002",
+            "rayId": "0000000000000031",
+            "traceId": "0000000000000000000000000000001a",
+            "spanId": "0000000000000015",
+            "trigger": "GET /boom",
+            "service": "example-error-probe",
+            "level": "error",
+            "error": "Cannot read properties of undefined (reading 'total')",
+            "message": "Cannot read properties of undefined (reading 'total')",
+            "account": "acc_test",
+            "type": "cf-worker",
+            "origin": "fetch"
+          }
+        },
+        {
+          "source": {
+            "message": "probe request",
+            "path": "/boom"
+          },
+          "dataset": "cloudflare-workers",
+          "timestamp": 1767308037325,
+          "$workers": {
+            "truncated": false,
+            "scriptName": "example-error-probe",
+            "scriptVersion": {
+              "id": "a1101020-0000-4000-8000-000000000001"
+            },
+            "eventType": "fetch",
+            "executionModel": "stateless",
+            "requestId": "00000000000000000000000000000002",
+            "event": {
+              "request": {
+                "method": "GET",
+                "url": "https://error-probe.example.com/boom",
+                "path": "/boom"
+              }
+            },
+            "traceId": "0000000000000000000000000000001a",
+            "spanId": "0000000000000015"
+          },
+          "$metadata": {
+            "id": "01M26889HN0000000000000001",
+            "requestId": "00000000000000000000000000000002",
+            "rayId": "0000000000000031",
+            "traceId": "0000000000000000000000000000001a",
+            "spanId": "0000000000000015",
+            "trigger": "GET /boom",
+            "service": "example-error-probe",
+            "message": "probe request",
+            "account": "acc_test",
+            "type": "cf-worker",
+            "origin": "fetch"
+          }
+        },
+        {
+          "source": {
+            "level": "error",
+            "message": "GET https://error-probe.example.com/boom"
+          },
+          "dataset": "cloudflare-workers",
+          "timestamp": 1767308037144,
+          "$workers": {
+            "truncated": false,
+            "event": {
+              "request": {
+                "cf": {
+                  "colo": "ATL",
+                  "country": "US",
+                  "httpProtocol": "HTTP/2"
+                },
+                "headers": {
+                  "user-agent": "kvwn-test"
+                },
+                "method": "GET",
+                "url": "https://error-probe.example.com/boom"
+              },
+              "path": "/boom",
+              "response": {
+                "status": 500
+              }
+            },
+            "scriptName": "example-error-probe",
+            "scriptVersion": {
+              "id": "a1101020-0000-4000-8000-000000000001"
+            },
+            "eventType": "fetch",
+            "executionModel": "stateless",
+            "requestId": "00000000000000000000000000000038",
+            "traceId": "00000000000000000000000000000011",
+            "outcome": "exception",
+            "wallTimeMs": 0,
+            "cpuTimeMs": 0
+          },
+          "$metadata": {
+            "id": "01M26889C00000000000000004",
+            "requestId": "00000000000000000000000000000038",
+            "rayId": "0000000000000030",
+            "traceId": "00000000000000000000000000000011",
+            "trigger": "GET /boom",
+            "service": "example-error-probe",
+            "level": "error",
+            "error": "GET https://error-probe.example.com/boom",
+            "message": "GET https://error-probe.example.com/boom",
+            "account": "acc_test",
+            "type": "cf-worker-event",
+            "origin": "fetch"
+          }
+        },
+        {
+          "source": {
+            "message": "Cannot read properties of undefined (reading 'total')",
+            "exception": {
+              "name": "TypeError",
+              "stack": "    at inner (index.js:8:18)\n    at Object.fetch (index.js:22:42)",
+              "timestamp": 1767308037144
+            }
+          },
+          "dataset": "cloudflare-workers",
+          "timestamp": 1767308037144,
+          "$workers": {
+            "truncated": false,
+            "scriptName": "example-error-probe",
+            "scriptVersion": {
+              "id": "a1101020-0000-4000-8000-000000000001"
+            },
+            "eventType": "fetch",
+            "executionModel": "stateless",
+            "requestId": "00000000000000000000000000000038",
+            "event": {
+              "request": {
+                "method": "GET",
+                "url": "https://error-probe.example.com/boom",
+                "path": "/boom"
+              }
+            },
+            "traceId": "00000000000000000000000000000011",
+            "spanId": "0000000000000035"
+          },
+          "$metadata": {
+            "id": "01M26889C00000000000000002",
+            "requestId": "00000000000000000000000000000038",
+            "rayId": "0000000000000030",
+            "traceId": "00000000000000000000000000000011",
+            "spanId": "0000000000000035",
+            "trigger": "GET /boom",
+            "service": "example-error-probe",
+            "level": "error",
+            "error": "Cannot read properties of undefined (reading 'total')",
+            "message": "Cannot read properties of undefined (reading 'total')",
+            "account": "acc_test",
+            "type": "cf-worker",
+            "origin": "fetch"
+          }
+        },
+        {
+          "source": {
+            "message": "probe request",
+            "path": "/boom"
+          },
+          "dataset": "cloudflare-workers",
+          "timestamp": 1767308037144,
+          "$workers": {
+            "truncated": false,
+            "scriptName": "example-error-probe",
+            "scriptVersion": {
+              "id": "a1101020-0000-4000-8000-000000000001"
+            },
+            "eventType": "fetch",
+            "executionModel": "stateless",
+            "requestId": "00000000000000000000000000000038",
+            "event": {
+              "request": {
+                "method": "GET",
+                "url": "https://error-probe.example.com/boom",
+                "path": "/boom"
+              }
+            },
+            "traceId": "00000000000000000000000000000011",
+            "spanId": "0000000000000035"
+          },
+          "$metadata": {
+            "id": "01M26889C00000000000000001",
+            "requestId": "00000000000000000000000000000038",
+            "rayId": "0000000000000030",
+            "traceId": "00000000000000000000000000000011",
+            "spanId": "0000000000000035",
+            "trigger": "GET /boom",
+            "service": "example-error-probe",
+            "message": "probe request",
+            "account": "acc_test",
+            "type": "cf-worker",
+            "origin": "fetch"
+          }
+        },
+        {
+          "source": {
+            "level": "error",
+            "message": "GET https://error-probe.example.com/boom"
+          },
+          "dataset": "cloudflare-workers",
+          "timestamp": 1767308037113,
+          "$workers": {
+            "truncated": false,
+            "event": {
+              "request": {
+                "cf": {
+                  "colo": "ATL",
+                  "country": "US",
+                  "httpProtocol": "HTTP/2"
+                },
+                "headers": {
+                  "user-agent": "kvwn-test"
+                },
+                "method": "GET",
+                "url": "https://error-probe.example.com/boom"
+              },
+              "path": "/boom",
+              "response": {
+                "status": 500
+              }
+            },
+            "scriptName": "example-error-probe",
+            "scriptVersion": {
+              "id": "a1101020-0000-4000-8000-000000000001"
+            },
+            "eventType": "fetch",
+            "executionModel": "stateless",
+            "requestId": "00000000000000000000000000000022",
+            "traceId": "0000000000000000000000000000001f",
+            "outcome": "exception",
+            "wallTimeMs": 0,
+            "cpuTimeMs": 0
+          },
+          "$metadata": {
+            "id": "01M26889B10000000000000004",
+            "requestId": "00000000000000000000000000000022",
+            "rayId": "000000000000002f",
+            "traceId": "0000000000000000000000000000001f",
+            "trigger": "GET /boom",
+            "service": "example-error-probe",
+            "level": "error",
+            "error": "GET https://error-probe.example.com/boom",
+            "message": "GET https://error-probe.example.com/boom",
+            "account": "acc_test",
+            "type": "cf-worker-event",
+            "origin": "fetch"
+          }
+        },
+        {
+          "source": {
+            "message": "Cannot read properties of undefined (reading 'total')",
+            "exception": {
+              "name": "TypeError",
+              "stack": "    at inner (index.js:8:18)\n    at Object.fetch (index.js:22:42)",
+              "timestamp": 1767308037113
+            }
+          },
+          "dataset": "cloudflare-workers",
+          "timestamp": 1767308037113,
+          "$workers": {
+            "truncated": false,
+            "scriptName": "example-error-probe",
+            "scriptVersion": {
+              "id": "a1101020-0000-4000-8000-000000000001"
+            },
+            "eventType": "fetch",
+            "executionModel": "stateless",
+            "requestId": "00000000000000000000000000000022",
+            "event": {
+              "request": {
+                "method": "GET",
+                "url": "https://error-probe.example.com/boom",
+                "path": "/boom"
+              }
+            },
+            "traceId": "0000000000000000000000000000001f",
+            "spanId": "0000000000000001"
+          },
+          "$metadata": {
+            "id": "01M26889B10000000000000002",
+            "requestId": "00000000000000000000000000000022",
+            "rayId": "000000000000002f",
+            "traceId": "0000000000000000000000000000001f",
+            "spanId": "0000000000000001",
+            "trigger": "GET /boom",
+            "service": "example-error-probe",
+            "level": "error",
+            "error": "Cannot read properties of undefined (reading 'total')",
+            "message": "Cannot read properties of undefined (reading 'total')",
+            "account": "acc_test",
+            "type": "cf-worker",
+            "origin": "fetch"
+          }
+        },
+        {
+          "source": {
+            "message": "probe request",
+            "path": "/boom"
+          },
+          "dataset": "cloudflare-workers",
+          "timestamp": 1767308037113,
+          "$workers": {
+            "truncated": false,
+            "scriptName": "example-error-probe",
+            "scriptVersion": {
+              "id": "a1101020-0000-4000-8000-000000000001"
+            },
+            "eventType": "fetch",
+            "executionModel": "stateless",
+            "requestId": "00000000000000000000000000000022",
+            "event": {
+              "request": {
+                "method": "GET",
+                "url": "https://error-probe.example.com/boom",
+                "path": "/boom"
+              }
+            },
+            "traceId": "0000000000000000000000000000001f",
+            "spanId": "0000000000000001"
+          },
+          "$metadata": {
+            "id": "01M26889B10000000000000001",
+            "requestId": "00000000000000000000000000000022",
+            "rayId": "000000000000002f",
+            "traceId": "0000000000000000000000000000001f",
+            "spanId": "0000000000000001",
+            "trigger": "GET /boom",
+            "service": "example-error-probe",
+            "message": "probe request",
+            "account": "acc_test",
+            "type": "cf-worker",
+            "origin": "fetch"
+          }
+        }
+      ],
+      "count": 10
+    },
+    "run": {
+      "id": "example-errors"
+    }
+  }
+}

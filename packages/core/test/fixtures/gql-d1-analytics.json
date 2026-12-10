@@ -1,0 +1,55 @@
+{
+ "data": {
+  "viewer": {
+   "accounts": [
+    {
+     "d1AnalyticsAdaptiveGroups": [
+      {
+       "sum": {
+        "readQueries": 4210,
+        "writeQueries": 180,
+        "rowsRead": 42600,
+        "rowsWritten": 710
+       },
+       "quantiles": {
+        "queryBatchTimeMsP90": 0.7
+       },
+       "dimensions": {
+        "databaseId": "11111111-1111-4111-8111-111111111111"
+       }
+      },
+      {
+       "sum": {
+        "readQueries": 3300,
+        "writeQueries": 900,
+        "rowsRead": 16200,
+        "rowsWritten": 2200
+       },
+       "quantiles": {
+        "queryBatchTimeMsP90": 0.36
+       },
+       "dimensions": {
+        "databaseId": "22222222-2222-4222-8222-222222222222"
+       }
+      },
+      {
+       "sum": {
+        "readQueries": 800,
+        "writeQueries": 40,
+        "rowsRead": 2950,
+        "rowsWritten": 60
+       },
+       "quantiles": {
+        "queryBatchTimeMsP90": 2.68
+       },
+       "dimensions": {
+        "databaseId": "33333333-3333-4333-8333-333333333333"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "errors": null
+}

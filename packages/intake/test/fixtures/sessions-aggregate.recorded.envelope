@@ -1,0 +1,3 @@
+{"sent_at":"2026-12-07T06:23:38.911Z"}
+{"type":"sessions"}
+{"aggregates":[{"started":"2026-12-07T04:00:00.000Z","exited":40,"errored":3,"crashed":1}],"attrs":{"release":"fixture-app@1.4.2","environment":"production"}}

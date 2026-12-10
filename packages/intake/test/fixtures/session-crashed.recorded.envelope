@@ -1,0 +1,3 @@
+{"sent_at":"2026-12-07T06:23:38.909Z"}
+{"type":"session"}
+{"sid":"39f10338449941ae83dce745c3eb38ae","init":false,"started":"2026-12-07T06:23:38.908Z","timestamp":"2026-12-07T06:23:38.910Z","status":"crashed","errors":1,"did":"user-123","duration":0.0013873577117919922,"attrs":{"release":"fixture-app@1.4.2","environment":"production"}}

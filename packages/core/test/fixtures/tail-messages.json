@@ -1,0 +1,309 @@
+{
+  "_note": "Example trace-v1 TailEventMessage frames for the event kinds and overload messages.",
+  "cases": {
+    "fetch-ok": {
+      "message": {
+        "wallTime": 1877,
+        "cpuTime": 1267,
+        "truncated": false,
+        "executionModel": "stateless",
+        "outcome": "ok",
+        "scriptVersion": {
+          "id": "a110100e-0000-4000-8000-000000000001"
+        },
+        "scriptName": "demo-shop",
+        "diagnosticsChannelEvents": [],
+        "exceptions": [],
+        "logs": [
+          {
+            "message": [
+              "{\"level\":\"info\",\"msg\":\"GET / 200\",\"path\":\"/\",\"status\":200}"
+            ],
+            "level": "log",
+            "timestamp": 1767225601549
+          }
+        ],
+        "eventTimestamp": 1767225600000,
+        "event": {
+          "request": {
+            "url": "https://demo-shop.example.com/",
+            "method": "GET",
+            "headers": {
+              "user-agent": "kvwn-test",
+              "cf-ray": "0000000000000028"
+            },
+            "cf": {
+              "colo": "YYZ",
+              "country": "US",
+              "httpProtocol": "HTTP/2"
+            }
+          },
+          "response": {
+            "status": 200
+          }
+        }
+      }
+    },
+    "fetch-404": {
+      "message": {
+        "wallTime": 144,
+        "cpuTime": 69,
+        "truncated": false,
+        "executionModel": "stateless",
+        "outcome": "ok",
+        "scriptVersion": {
+          "id": "a110100e-0000-4000-8000-000000000001"
+        },
+        "scriptName": "demo-shop",
+        "diagnosticsChannelEvents": [],
+        "exceptions": [],
+        "logs": [
+          {
+            "message": [
+              "{\"level\":\"info\",\"msg\":\"GET /not-found 404\",\"path\":\"/not-found\",\"status\":404}"
+            ],
+            "level": "log",
+            "timestamp": 1767225603610
+          }
+        ],
+        "eventTimestamp": 1767225603609,
+        "event": {
+          "request": {
+            "url": "https://demo-shop.example.com/not-found",
+            "method": "GET",
+            "headers": {
+              "user-agent": "kvwn-test",
+              "cf-ray": "0000000000000029"
+            },
+            "cf": {
+              "colo": "BOS",
+              "country": "US",
+              "httpProtocol": "HTTP/2"
+            }
+          },
+          "response": {
+            "status": 404
+          }
+        }
+      }
+    },
+    "fetch-nologs": {
+      "message": {
+        "wallTime": 12,
+        "cpuTime": 6,
+        "truncated": false,
+        "executionModel": "stateless",
+        "outcome": "ok",
+        "scriptVersion": {
+          "id": "a110100e-0000-4000-8000-000000000001"
+        },
+        "scriptName": "demo-shop",
+        "diagnosticsChannelEvents": [],
+        "exceptions": [],
+        "logs": [],
+        "eventTimestamp": 1767225610808,
+        "event": {
+          "request": {
+            "url": "https://demo-shop.example.com/api/health",
+            "method": "GET",
+            "headers": {
+              "user-agent": "kvwn-test",
+              "cf-ray": "000000000000002a"
+            },
+            "cf": {
+              "colo": "PDX",
+              "country": "US",
+              "httpProtocol": "HTTP/2"
+            }
+          },
+          "response": {
+            "status": 200
+          }
+        }
+      }
+    },
+    "scheduled": {
+      "message": {
+        "wallTime": 0,
+        "cpuTime": 0,
+        "truncated": false,
+        "executionModel": "stateless",
+        "outcome": "ok",
+        "scriptVersion": {
+          "id": "a1101019-0000-4000-8000-000000000001"
+        },
+        "scriptName": "example-cron",
+        "diagnosticsChannelEvents": [],
+        "exceptions": [],
+        "logs": [
+          {
+            "message": [
+              "Example maintenance job completed"
+            ],
+            "level": "log",
+            "timestamp": 1767225651217
+          }
+        ],
+        "eventTimestamp": 1767225651216,
+        "event": {
+          "cron": "* * * * *",
+          "scheduledTime": 1767225650416
+        }
+      }
+    },
+    "fetch-exception": {
+      "message": {
+        "wallTime": 31,
+        "cpuTime": 12,
+        "truncated": false,
+        "executionModel": "stateless",
+        "outcome": "exception",
+        "scriptVersion": {
+          "id": "a110100e-0000-4000-8000-000000000001"
+        },
+        "scriptName": "demo-shop",
+        "diagnosticsChannelEvents": [],
+        "exceptions": [
+          {
+            "name": "TypeError",
+            "message": "Cannot read properties of undefined (reading \"id\")",
+            "timestamp": 1767225671426,
+            "stack": "TypeError: Cannot read properties of undefined (reading \"id\")\n    at handleCheckout (worker.js:12:34)\n    at async Object.fetch (worker.js:5:9)"
+          }
+        ],
+        "logs": [
+          {
+            "message": [
+              "checkout start",
+              {
+                "cart": "c_1"
+              }
+            ],
+            "level": "info",
+            "timestamp": 1767225671419
+          },
+          {
+            "message": [
+              "failed"
+            ],
+            "level": "error",
+            "timestamp": 1767225671425
+          }
+        ],
+        "eventTimestamp": 1767225671416,
+        "event": {
+          "request": {
+            "url": "https://demo-shop.example.com/api/checkout",
+            "method": "POST",
+            "headers": {
+              "user-agent": "kvwn-test",
+              "cf-ray": "0000000000000026-YYZ"
+            },
+            "cf": {
+              "colo": "YYZ",
+              "country": "US",
+              "httpProtocol": "HTTP/2"
+            }
+          }
+        }
+      }
+    },
+    "queue": {
+      "message": {
+        "wallTime": 5,
+        "cpuTime": 3,
+        "truncated": false,
+        "executionModel": "stateless",
+        "outcome": "ok",
+        "scriptVersion": {
+          "id": "a110100e-0000-4000-8000-000000000001"
+        },
+        "scriptName": "nextjs",
+        "diagnosticsChannelEvents": [],
+        "exceptions": [],
+        "logs": [
+          {
+            "message": [
+              "processed batch"
+            ],
+            "level": "log",
+            "timestamp": 1767225671418
+          }
+        ],
+        "eventTimestamp": 1767225671416,
+        "event": {
+          "queue": "jobs",
+          "batchSize": 3
+        }
+      }
+    },
+    "rpc": {
+      "message": {
+        "wallTime": 5,
+        "cpuTime": 3,
+        "truncated": false,
+        "executionModel": "stateless",
+        "outcome": "ok",
+        "scriptVersion": {
+          "id": "a110100e-0000-4000-8000-000000000001"
+        },
+        "scriptName": "demo-shop",
+        "diagnosticsChannelEvents": [],
+        "exceptions": [],
+        "logs": [],
+        "eventTimestamp": 1767225671416,
+        "entrypoint": "Api",
+        "event": {
+          "rpcMethod": "getOrder"
+        }
+      }
+    },
+    "alarm": {
+      "message": {
+        "wallTime": 5,
+        "cpuTime": 3,
+        "truncated": false,
+        "executionModel": "stateless",
+        "outcome": "ok",
+        "scriptVersion": {
+          "id": "a110100e-0000-4000-8000-000000000001"
+        },
+        "scriptName": "demo-shop",
+        "diagnosticsChannelEvents": [],
+        "exceptions": [],
+        "logs": [],
+        "eventTimestamp": 1767225671416,
+        "event": {
+          "scheduledTime": "2026-01-01T00:01:11.416Z"
+        }
+      }
+    },
+    "overload": {
+      "message": {
+        "type": "overload",
+        "message": "Tail is overloaded; some events dropped",
+        "eventTimestamp": 1767225671916,
+        "outcome": "unknown",
+        "logs": [],
+        "exceptions": []
+      }
+    },
+    "overload-stop": {
+      "message": {
+        "type": "overload-stop",
+        "message": "Tail is no longer overloaded",
+        "eventTimestamp": 1767225672316,
+        "outcome": "unknown",
+        "logs": [],
+        "exceptions": []
+      }
+    },
+    "malformed": {
+      "message": {
+        "outcome": 42,
+        "logs": "nope",
+        "event": null
+      }
+    }
+  }
+}

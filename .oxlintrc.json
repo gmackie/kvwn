@@ -1,0 +1,22 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "react", "oxc", "unicorn", "import"],
+  "ignorePatterns": [
+    "**/dist/**",
+    "**/node_modules/**",
+    "**/test/fixtures/**",
+    "docs/**"
+  ],
+  "rules": {
+    "no-explicit-any": "warn",
+    "no-non-null-assertion": "off",
+    "react/set-state-in-effect": "warn",
+    "react/purity": "warn",
+    "react/incompatible-library": "warn",
+    "react/refs": "warn",
+    "typescript/no-base-to-string": "warn"
+  },
+  "categories": {
+    "correctness": "error"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "@kvwn/station",
+  "version": "0.3.1",
+  "private": true,
+  "description": "The hosted part of kvwn: accepts what Sentry SDKs send, groups errors into issues, and keeps them in D1 and R2.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": "^26.13.1"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc -p tsconfig.test.json",
+    "dev": "wrangler dev",
+    "check:bundle": "wrangler deploy --dry-run --outdir .wrangler/dry-run"
+  },
+  "dependencies": {
+    "@jridgewell/trace-mapping": "0.3.31",
+    "@kvwn/intake": "workspace:*"
+  },
+  "devDependencies": {
+    "wrangler": "4.164.0"
+  }
+}

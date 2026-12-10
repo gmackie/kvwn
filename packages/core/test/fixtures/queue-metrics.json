@@ -1,0 +1,10 @@
+{
+ "success": true,
+ "errors": [],
+ "messages": [],
+ "result": {
+  "backlog_count": 240,
+  "backlog_bytes": 182400,
+  "oldest_message_timestamp_ms": 1767225610000
+ }
+}

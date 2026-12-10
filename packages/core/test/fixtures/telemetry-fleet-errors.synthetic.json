@@ -1,0 +1,36 @@
+{
+ "success": true,
+ "errors": [],
+ "messages": [],
+ "result": {
+  "calculations": [
+   {
+    "alias": "errors",
+    "calculation": "count",
+    "aggregates": [
+     {
+      "value": 17,
+      "count": 17,
+      "groups": [
+       {
+        "key": "$metadata.service",
+        "value": "demo-shop"
+       }
+      ]
+     },
+     {
+      "value": 1,
+      "count": 1,
+      "groups": [
+       {
+        "key": "$metadata.service",
+        "value": "kumo"
+       }
+      ]
+     }
+    ],
+    "series": []
+   }
+  ]
+ }
+}

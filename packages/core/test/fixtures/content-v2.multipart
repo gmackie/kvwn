@@ -1,0 +1,12 @@
+--example-worker-response
+Content-Disposition: form-data; name="worker.js"; filename="worker.js"
+Content-Type: application/javascript+module
+
+export default { fetch() { return new Response("Example") } };
+//# sourceMappingURL=worker.js.map
+--example-worker-response
+Content-Disposition: form-data; name="worker.js.map"; filename="worker.js.map"
+Content-Type: application/source-map
+
+{"version":3,"file":"worker.js","sources":["src/worker.ts"],"names":[],"mappings":"AAAA"}
+--example-worker-response--

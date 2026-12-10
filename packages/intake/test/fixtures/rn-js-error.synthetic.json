@@ -1,0 +1,46 @@
+{
+  "event_id": "9f2c1d7a5b3e4f60a1b2c3d4e5f60718",
+  "timestamp": 1796620000.123,
+  "platform": "javascript",
+  "level": "fatal",
+  "release": "com.example.app@1.3.0+42",
+  "dist": "42",
+  "environment": "production",
+  "sdk": {
+    "name": "sentry.javascript.react-native",
+    "version": "8.28.1",
+    "packages": [{ "name": "npm:@sentry/react-native", "version": "8.28.1" }]
+  },
+  "exception": {
+    "values": [
+      {
+        "type": "TypeError",
+        "value": "undefined is not a function",
+        "mechanism": { "type": "onerror", "handled": false },
+        "stacktrace": {
+          "frames": [
+            { "function": "flushedQueue", "filename": "app:///index.android.bundle", "abs_path": "app:///index.android.bundle", "lineno": 1, "colno": 284110, "in_app": true },
+            { "function": "anonymous", "filename": "app:///index.android.bundle", "abs_path": "app:///index.android.bundle", "lineno": 1, "colno": 913220, "in_app": true },
+            { "function": "x", "filename": "app:///index.android.bundle", "abs_path": "app:///index.android.bundle", "lineno": 1, "colno": 1270455, "in_app": true }
+          ]
+        }
+      }
+    ]
+  },
+  "debug_meta": {
+    "images": [
+      { "type": "sourcemap", "code_file": "app:///index.android.bundle", "debug_id": "C941D872-AF1F-4F0C-A7FF-AD3D295FE153" }
+    ]
+  },
+  "contexts": {
+    "device": { "family": "Pixel", "model": "Pixel 8", "name": "Sam's Pixel", "simulator": false },
+    "os": { "name": "Android", "version": "14", "build": "UQ1A.240205.004" },
+    "app": { "app_identifier": "com.example.app", "app_version": "1.3.0", "app_build": "42" }
+  },
+  "user": { "id": "u_8812", "ip_address": "{{auto}}" },
+  "tags": { "hermes": "true", "screen": "Calendar" },
+  "breadcrumbs": [
+    { "timestamp": 1796619990.5, "category": "navigation", "data": { "from": "Home", "to": "Calendar" } },
+    { "timestamp": 1796619998.1, "category": "xhr", "data": { "url": "https://api.example.com/events?family=77&token=abcd1234", "status_code": 200 } }
+  ]
+}

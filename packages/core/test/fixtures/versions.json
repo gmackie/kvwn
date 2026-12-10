@@ -1,0 +1,71 @@
+{
+ "result": {
+  "items": [
+   {
+    "id": "a1101024-0000-4000-8000-000000000001",
+    "number": 179,
+    "metadata": {
+     "created_on": "2026-02-17T12:00:00.000000Z",
+     "source": "wrangler",
+     "author_id": "00000000000000000000000000000017",
+     "author_email": "redacted@example.com",
+     "has_preview": false
+    },
+    "annotations": {
+     "workers/triggered_by": "secret"
+    }
+   },
+   {
+    "id": "a1101006-0000-4000-8000-000000000001",
+    "number": 178,
+    "metadata": {
+     "created_on": "2026-02-10T12:00:00.000000Z",
+     "source": "wrangler",
+     "author_id": "00000000000000000000000000000017",
+     "author_email": "redacted@example.com",
+     "has_preview": true
+    },
+    "annotations": {
+     "workers/triggered_by": "version_upload"
+    }
+   },
+   {
+    "id": "a1101010-0000-4000-8000-000000000001",
+    "number": 177,
+    "metadata": {
+     "created_on": "2026-02-08T12:00:00.000000Z",
+     "source": "wrangler",
+     "author_id": "00000000000000000000000000000017",
+     "author_email": "redacted@example.com",
+     "has_preview": true
+    },
+    "annotations": {
+     "workers/triggered_by": "version_upload"
+    }
+   },
+   {
+    "id": "a1101009-0000-4000-8000-000000000001",
+    "number": 176,
+    "metadata": {
+     "created_on": "2026-02-06T12:00:00.000000Z",
+     "source": "wrangler",
+     "author_id": "00000000000000000000000000000017",
+     "author_email": "redacted@example.com",
+     "has_preview": true
+    },
+    "annotations": {
+     "workers/triggered_by": "version_upload"
+    }
+   }
+  ]
+ },
+ "success": true,
+ "errors": null,
+ "messages": null,
+ "result_info": {
+  "page": 1,
+  "per_page": 10,
+  "count": 10,
+  "total_count": 179
+ }
+}

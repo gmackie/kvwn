@@ -1,0 +1,6 @@
+{
+ "data": null,
+ "errors": [
+  { "message": "unknown field 'queuesBacklogAdaptiveGroups' on type 'Account'" }
+ ]
+}

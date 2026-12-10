@@ -1,0 +1,15 @@
+{
+ "data": {
+  "viewer": {
+   "accounts": [
+    {
+     "queueBacklogAdaptiveGroups": [
+      { "avg": { "messages": 1180, "bytes": 850000 }, "dimensions": { "queueId": "aaaa1111aaaa1111aaaa1111aaaa1111" } },
+      { "avg": { "messages": 0, "bytes": 0 }, "dimensions": { "queueId": "bbbb2222bbbb2222bbbb2222bbbb2222" } }
+     ]
+    }
+   ]
+  }
+ },
+ "errors": null
+}

@@ -1,0 +1,90 @@
+{
+  "name": "@kvwn/cli",
+  "version": "0.3.1",
+  "description": "kvwn CLI: Cloudflare Workers diagnosis from the terminal, plus the pure renderers an embedder can reuse",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gmackie/kvwn.git",
+    "directory": "packages/cli"
+  },
+  "type": "module",
+  "engines": {
+    "node": "^26.13.1"
+  },
+  "bin": {
+    "kvwn": "./bin/kvwn.js"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "README.md"
+  ],
+  "publishConfig": {
+    "main": "./dist/main.js",
+    "types": "./dist/main.d.ts",
+    "exports": {
+      ".": {
+        "types": "./dist/main.d.ts",
+        "default": "./dist/main.js"
+      },
+      "./output": {
+        "types": "./dist/output.d.ts",
+        "default": "./dist/output.js"
+      },
+      "./commands/logs": {
+        "types": "./dist/commands/logs.d.ts",
+        "default": "./dist/commands/logs.js"
+      },
+      "./commands/errors": {
+        "types": "./dist/commands/errors.d.ts",
+        "default": "./dist/commands/errors.js"
+      },
+      "./commands/deploys": {
+        "types": "./dist/commands/deploys.d.ts",
+        "default": "./dist/commands/deploys.js"
+      },
+      "./commands/workers": {
+        "types": "./dist/commands/workers.d.ts",
+        "default": "./dist/commands/workers.js"
+      },
+      "./commands/doctor": {
+        "types": "./dist/commands/doctor.d.ts",
+        "default": "./dist/commands/doctor.js"
+      },
+      "./runtime": {
+        "types": "./dist/runtime.d.ts",
+        "default": "./dist/runtime.js"
+      },
+      "./root": {
+        "types": "./dist/root.d.ts",
+        "default": "./dist/root.js"
+      }
+    }
+  },
+  "exports": {
+    ".": "./src/main.ts",
+    "./output": "./src/output.ts",
+    "./commands/logs": "./src/commands/logs.ts",
+    "./commands/errors": "./src/commands/errors.ts",
+    "./commands/deploys": "./src/commands/deploys.ts",
+    "./commands/workers": "./src/commands/workers.ts",
+    "./commands/doctor": "./src/commands/doctor.ts",
+    "./runtime": "./src/runtime.ts",
+    "./root": "./src/root.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc -p tsconfig.test.json",
+    "build": "tsc -p tsconfig.build.json",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@kvwn/core": "workspace:*",
+    "effect": "4.1.4",
+    "@effect/platform-node": "4.1.4",
+    "@kvwn/tui": "workspace:*",
+    "@effect/platform-node-shared": "4.1.4"
+  },
+  "main": "./src/main.ts",
+  "types": "./src/main.ts"
+}

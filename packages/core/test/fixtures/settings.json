@@ -1,0 +1,43 @@
+{
+  "result": {
+    "placement": {},
+    "compatibility_date": "2026-02-24",
+    "compatibility_flags": [
+      "nodejs_compat"
+    ],
+    "usage_model": "standard",
+    "tags": [],
+    "tail_consumers": [],
+    "logpush": false,
+    "annotations": {
+      "workers/triggered_by": "secret"
+    },
+    "bindings": [
+      {
+        "name": "ASSETS",
+        "type": "assets"
+      },
+      {
+        "name": "IMAGES",
+        "type": "images"
+      },
+      {
+        "name": "APP_NAME",
+        "type": "plain_text",
+        "text": "example-store"
+      },
+      {
+        "name": "PAYMENTS_API_TOKEN",
+        "type": "secret_text"
+      },
+      {
+        "id": "00000000000000000000000000000036",
+        "name": "HYPERDRIVE",
+        "type": "hyperdrive"
+      }
+    ]
+  },
+  "success": true,
+  "errors": [],
+  "messages": []
+}

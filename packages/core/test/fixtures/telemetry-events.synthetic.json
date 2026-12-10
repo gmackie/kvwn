@@ -1,0 +1,262 @@
+{
+ "success": true,
+ "errors": [],
+ "messages": [],
+ "result": {
+  "run": {
+   "id": "run_synthetic",
+   "status": "done"
+  },
+  "events": {
+   "events": [
+    {
+     "dataset": "cloudflare-workers",
+     "timestamp": 1788953100003,
+     "$metadata": {
+      "id": "01K4A1F300003",
+      "requestId": "a1f3c9e2d4b5a6c7",
+      "service": "demo-shop",
+      "type": "cf-worker",
+      "level": "info",
+      "message": "order fetched",
+      "account": "acc_test",
+      "region": "wnam"
+     },
+     "source": [
+      "order fetched",
+      {
+       "orderId": "ord_123"
+      }
+     ]
+    },
+    {
+     "dataset": "cloudflare-workers",
+     "timestamp": 1788953100005,
+     "$metadata": {
+      "id": "01K4A1F300005",
+      "requestId": "a1f3c9e2d4b5a6c7",
+      "service": "demo-shop",
+      "type": "cf-worker",
+      "level": "warn",
+      "message": "cache miss",
+      "account": "acc_test",
+      "region": "wnam"
+     },
+     "source": "cache miss"
+    },
+    {
+     "dataset": "cloudflare-workers",
+     "timestamp": 1788953000007,
+     "$metadata": {
+      "id": "01K4B2E400007",
+      "requestId": "b2e4d0f3a5c6b7d8",
+      "service": "demo-shop",
+      "type": "cf-worker",
+      "level": "error",
+      "message": "Uncaught TypeError: Cannot read properties of undefined (reading 'total')",
+      "account": "acc_test",
+      "region": "wnam",
+      "error": "TypeError: Cannot read properties of undefined (reading 'total')"
+     },
+     "source": {
+      "exception": {
+       "name": "TypeError",
+       "message": "Cannot read properties of undefined (reading 'total')",
+       "stack": "TypeError: Cannot read properties of undefined (reading 'total')\n    at computeTotal (worker.js:412:27)\n    at async handleCheckout (worker.js:388:15)\n    at async Object.fetch (worker.js:120:9)"
+      }
+     }
+    },
+    {
+     "dataset": "cloudflare-workers",
+     "timestamp": 1788953000002,
+     "$metadata": {
+      "id": "01K4B2E400002",
+      "requestId": "b2e4d0f3a5c6b7d8",
+      "service": "demo-shop",
+      "type": "cf-worker",
+      "level": "info",
+      "message": "checkout start",
+      "account": "acc_test",
+      "region": "wnam"
+     },
+     "source": "checkout start"
+    },
+    {
+     "dataset": "cloudflare-workers",
+     "timestamp": 1788952700000,
+     "$metadata": {
+      "id": "01K4E5B700000",
+      "requestId": "e5b7a3c6d8f9e0a1",
+      "service": "demo-shop",
+      "type": "cf-worker",
+      "level": "info",
+      "message": "orphan log line",
+      "account": "acc_test",
+      "region": "wnam"
+     },
+     "source": "orphan log line"
+    },
+    {
+     "dataset": "cloudflare-workers",
+     "timestamp": 1788952800000,
+     "$metadata": {
+      "id": "01K4D4A600000",
+      "requestId": "d4a6f2b5c7e8d9f0",
+      "service": "demo-shop",
+      "type": "cf-worker-event",
+      "level": "info",
+      "message": "queue orders-queue",
+      "account": "acc_test",
+      "region": "wnam",
+      "trigger": "queue",
+      "duration": 48
+     },
+     "$workers": {
+      "scriptName": "demo-shop",
+      "eventType": "queue",
+      "requestId": "d4a6f2b5c7e8d9f0",
+      "outcome": "ok",
+      "wallTimeMs": 48,
+      "cpuTimeMs": 12,
+      "event": {
+       "queue": "orders-queue",
+       "batchSize": 3
+      },
+      "scriptVersion": {
+       "id": "6f2c1b8e-0000-4000-8000-00000000abcd"
+      },
+      "entrypoint": "default",
+      "truncated": false,
+      "executionModel": "stateless"
+     }
+    },
+    {
+     "dataset": "cloudflare-workers",
+     "timestamp": 1788952900000,
+     "$metadata": {
+      "id": "01K4C3F500000",
+      "requestId": "c3f5e1a4b6d7c8e9",
+      "service": "demo-shop",
+      "type": "cf-worker-event",
+      "level": "info",
+      "message": "scheduled */5 * * * *",
+      "account": "acc_test",
+      "region": "wnam",
+      "trigger": "scheduled",
+      "duration": 210
+     },
+     "$workers": {
+      "scriptName": "demo-shop",
+      "eventType": "scheduled",
+      "requestId": "c3f5e1a4b6d7c8e9",
+      "outcome": "ok",
+      "wallTimeMs": 210,
+      "cpuTimeMs": 35,
+      "event": {
+       "cron": "*/5 * * * *",
+       "scheduledTime": 1788952900000
+      },
+      "scriptVersion": {
+       "id": "6f2c1b8e-0000-4000-8000-00000000abcd"
+      },
+      "entrypoint": "default",
+      "truncated": false,
+      "executionModel": "stateless"
+     }
+    },
+    {
+     "dataset": "cloudflare-workers",
+     "timestamp": 1788953000000,
+     "$metadata": {
+      "id": "01K4B2E400000",
+      "requestId": "b2e4d0f3a5c6b7d8",
+      "service": "demo-shop",
+      "type": "cf-worker-event",
+      "level": "error",
+      "message": "POST https://demo-shop.example.com/api/checkout",
+      "account": "acc_test",
+      "region": "wnam",
+      "url": "https://demo-shop.example.com/api/checkout",
+      "statusCode": 500,
+      "trigger": "POST /api/checkout",
+      "duration": 31
+     },
+     "$workers": {
+      "scriptName": "demo-shop",
+      "eventType": "fetch",
+      "requestId": "b2e4d0f3a5c6b7d8",
+      "outcome": "exception",
+      "wallTimeMs": 31,
+      "cpuTimeMs": 9,
+      "event": {
+       "request": {
+        "url": "https://demo-shop.example.com/api/checkout",
+        "method": "POST",
+        "path": "/api/checkout",
+        "cf": {
+         "colo": "SJC"
+        }
+       },
+       "response": {
+        "status": 500
+       }
+      },
+      "scriptVersion": {
+       "id": "6f2c1b8e-0000-4000-8000-00000000abcd"
+      },
+      "entrypoint": "default",
+      "truncated": false,
+      "executionModel": "stateless"
+     }
+    },
+    {
+     "dataset": "cloudflare-workers",
+     "timestamp": 1788953100000,
+     "$metadata": {
+      "id": "01K4A1F300000",
+      "requestId": "a1f3c9e2d4b5a6c7",
+      "service": "demo-shop",
+      "type": "cf-worker-event",
+      "level": "info",
+      "message": "GET https://demo-shop.example.com/api/orders?limit=5",
+      "account": "acc_test",
+      "region": "wnam",
+      "url": "https://demo-shop.example.com/api/orders?limit=5",
+      "statusCode": 200,
+      "trigger": "GET /api/orders",
+      "duration": 12,
+      "coldStart": false
+     },
+     "$workers": {
+      "scriptName": "demo-shop",
+      "eventType": "fetch",
+      "requestId": "a1f3c9e2d4b5a6c7",
+      "outcome": "ok",
+      "wallTimeMs": 12,
+      "cpuTimeMs": 3,
+      "event": {
+       "request": {
+        "url": "https://demo-shop.example.com/api/orders?limit=5",
+        "method": "GET",
+        "path": "/api/orders",
+        "cf": {
+         "colo": "SJC"
+        }
+       },
+       "response": {
+        "status": 200
+       }
+      },
+      "scriptVersion": {
+       "id": "6f2c1b8e-0000-4000-8000-00000000abcd"
+      },
+      "entrypoint": "default",
+      "truncated": false,
+      "executionModel": "stateless"
+     }
+    }
+   ],
+   "count": 9
+  }
+ }
+}

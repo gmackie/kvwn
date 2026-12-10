@@ -1,0 +1,14 @@
+packages:
+  - packages/*
+  - apps/*
+minimumReleaseAge: 5760
+trustPolicy: no-downgrade
+trustPolicyIgnoreAfter: 525600
+strictDepBuilds: true
+blockExoticSubdeps: true
+allowBuilds:
+  esbuild: true
+  msgpackr-extract: false
+  # wrangler's runtime ships its binary as an optional platform package; its postinstall only
+  # checks for it.
+  workerd: false

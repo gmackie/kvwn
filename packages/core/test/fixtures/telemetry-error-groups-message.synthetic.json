@@ -1,0 +1,26 @@
+{
+ "success": true,
+ "errors": [],
+ "messages": [],
+ "result": {
+  "calculations": [
+   {
+    "alias": "count",
+    "calculation": "count",
+    "aggregates": [
+     {
+      "value": 2,
+      "count": 2,
+      "groups": [
+       {
+        "key": "$metadata.message",
+        "value": "Payment provider returned 402"
+       }
+      ]
+     }
+    ],
+    "series": []
+   }
+  ]
+ }
+}

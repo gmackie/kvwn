@@ -1,0 +1,73 @@
+{
+ "result": {
+  "deployments": [
+   {
+    "id": "a1101018-0000-4000-8000-000000000001",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "redacted@example.com",
+    "annotations": {
+     "workers/triggered_by": "secret"
+    },
+    "versions": [
+     {
+      "version_id": "a1101024-0000-4000-8000-000000000001",
+      "percentage": 100
+     }
+    ],
+    "created_on": "2026-02-17T12:00:00.000000Z"
+   },
+   {
+    "id": "a1101003-0000-4000-8000-000000000001",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "redacted@example.com",
+    "annotations": {
+     "workers/triggered_by": "deployment"
+    },
+    "versions": [
+     {
+      "version_id": "a1101006-0000-4000-8000-000000000001",
+      "percentage": 100
+     }
+    ],
+    "created_on": "2026-02-11T12:00:00.000000Z"
+   },
+   {
+    "id": "a1101037-0000-4000-8000-000000000001",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "redacted@example.com",
+    "annotations": {
+     "workers/triggered_by": "deployment"
+    },
+    "versions": [
+     {
+      "version_id": "a1101010-0000-4000-8000-000000000001",
+      "percentage": 100
+     }
+    ],
+    "created_on": "2026-02-09T12:00:00.000000Z"
+   },
+   {
+    "id": "a110100f-0000-4000-8000-000000000001",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "redacted@example.com",
+    "annotations": {
+     "workers/triggered_by": "deployment"
+    },
+    "versions": [
+     {
+      "version_id": "a1101009-0000-4000-8000-000000000001",
+      "percentage": 100
+     }
+    ],
+    "created_on": "2026-02-07T12:00:00.000000Z"
+   }
+  ]
+ },
+ "success": true,
+ "errors": [],
+ "messages": []
+}

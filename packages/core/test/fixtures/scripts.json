@@ -1,0 +1,209 @@
+{
+  "result": [
+    {
+      "created_on": "2026-02-01T12:00:00.000000Z",
+      "modified_on": "2026-02-12T12:00:00.000000Z",
+      "id": "example-store-web",
+      "tag": "00000000000000000000000000000012",
+      "tags": [],
+      "deployment_id": "",
+      "tail_consumers": null,
+      "logpush": false,
+      "has_assets": true,
+      "has_modules": true,
+      "etag": "000000000000000000000000000000000000000000000000000000000000001c",
+      "handlers": [
+        "fetch"
+      ],
+      "last_deployed_from": "wrangler",
+      "compatibility_date": "2026-02-24",
+      "compatibility_flags": [
+        "nodejs_compat"
+      ],
+      "usage_model": "standard",
+      "routes": null
+    },
+    {
+      "created_on": "2026-02-04T12:00:00.000000Z",
+      "modified_on": "2026-02-05T12:00:00.000000Z",
+      "id": "example-billing",
+      "tag": "0000000000000000000000000000003c",
+      "tags": [],
+      "deployment_id": "",
+      "tail_consumers": null,
+      "logpush": false,
+      "has_assets": true,
+      "has_modules": true,
+      "etag": "0000000000000000000000000000000000000000000000000000000000000008",
+      "handlers": [
+        "fetch"
+      ],
+      "last_deployed_from": "wrangler",
+      "compatibility_date": "2026-03-01",
+      "compatibility_flags": [
+        "nodejs_compat"
+      ],
+      "usage_model": "standard",
+      "routes": null
+    },
+    {
+      "created_on": "2026-02-15T12:00:00.000000Z",
+      "modified_on": "2026-02-16T12:00:00.000000Z",
+      "id": "example-media",
+      "tag": "00000000000000000000000000000023",
+      "tags": [],
+      "deployment_id": "",
+      "tail_consumers": null,
+      "logpush": false,
+      "has_assets": true,
+      "has_modules": true,
+      "etag": "000000000000000000000000000000000000000000000000000000000000000d",
+      "handlers": [
+        "fetch"
+      ],
+      "named_handlers": [
+        {
+          "name": "ExampleCounter",
+          "handlers": [
+            "increment"
+          ]
+        }
+      ],
+      "last_deployed_from": "wrangler",
+      "compatibility_date": "2026-08-26",
+      "compatibility_flags": [
+        "nodejs_compat"
+      ],
+      "usage_model": "standard",
+      "routes": null
+    },
+    {
+      "created_on": "2026-02-02T12:00:00.000000Z",
+      "modified_on": "2026-02-18T12:00:00.000000Z",
+      "id": "example-analytics",
+      "tag": "00000000000000000000000000000007",
+      "tags": [
+        "cf:service=example-analytics"
+      ],
+      "deployment_id": "",
+      "tail_consumers": null,
+      "logpush": false,
+      "observability": {
+        "enabled": true,
+        "head_sampling_rate": 1,
+        "redact_query_string": false,
+        "logs": {
+          "enabled": true,
+          "head_sampling_rate": 1,
+          "persist": true,
+          "invocation_logs": true
+        },
+        "traces": {
+          "enabled": false,
+          "persist": true,
+          "head_sampling_rate": 1
+        }
+      },
+      "has_assets": true,
+      "has_modules": true,
+      "etag": "0000000000000000000000000000000000000000000000000000000000000013",
+      "handlers": [
+        "fetch",
+        "scheduled"
+      ],
+      "last_deployed_from": "wrangler",
+      "compatibility_date": "2025-04-01",
+      "compatibility_flags": [
+        "nodejs_compat",
+        "enable_weak_ref"
+      ],
+      "usage_model": "standard",
+      "limits": {
+        "cpu_ms": 5000
+      },
+      "routes": null
+    },
+    {
+      "created_on": "2026-02-13T12:00:00.000000Z",
+      "modified_on": "2026-02-14T12:00:00.000000Z",
+      "id": "example-analytics-staging",
+      "tag": "0000000000000000000000000000001b",
+      "tags": [
+        "cf:service=example-analytics",
+        "cf:environment=staging"
+      ],
+      "deployment_id": "",
+      "tail_consumers": null,
+      "logpush": false,
+      "observability": {
+        "enabled": true,
+        "head_sampling_rate": 1,
+        "redact_query_string": false,
+        "logs": {
+          "enabled": true,
+          "head_sampling_rate": 1,
+          "persist": true,
+          "invocation_logs": true
+        },
+        "traces": {
+          "enabled": false,
+          "persist": true,
+          "head_sampling_rate": 1
+        }
+      },
+      "has_assets": true,
+      "has_modules": true,
+      "etag": "0000000000000000000000000000000000000000000000000000000000000021",
+      "handlers": [
+        "fetch",
+        "scheduled"
+      ],
+      "last_deployed_from": "wrangler",
+      "compatibility_date": "2025-04-01",
+      "compatibility_flags": [
+        "nodejs_compat",
+        "enable_weak_ref"
+      ],
+      "usage_model": "standard",
+      "limits": {
+        "cpu_ms": 5000
+      },
+      "routes": null
+    },
+    {
+      "created_on": "2026-02-03T12:00:00.000000Z",
+      "modified_on": "2026-02-19T12:00:00.000000Z",
+      "id": "example-notify",
+      "tag": "0000000000000000000000000000003f",
+      "tags": [],
+      "deployment_id": "",
+      "tail_consumers": null,
+      "logpush": false,
+      "has_assets": true,
+      "has_modules": true,
+      "etag": "000000000000000000000000000000000000000000000000000000000000000c",
+      "handlers": [
+        "scheduled",
+        "fetch"
+      ],
+      "named_handlers": [
+        {
+          "name": "ExampleCounter",
+          "handlers": [
+            "increment"
+          ]
+        }
+      ],
+      "last_deployed_from": "wrangler",
+      "compatibility_date": "2025-12-01",
+      "compatibility_flags": [
+        "nodejs_compat"
+      ],
+      "usage_model": "standard",
+      "routes": null
+    }
+  ],
+  "success": true,
+  "errors": [],
+  "messages": []
+}

@@ -1,0 +1,16 @@
+{
+ "data": {
+  "viewer": {
+   "accounts": [
+    {
+     "d1StorageAdaptiveGroups": [
+      { "max": { "databaseSizeBytes": 12582912 }, "dimensions": { "databaseId": "11111111-1111-4111-8111-111111111111" } },
+      { "max": { "databaseSizeBytes": 4194304 }, "dimensions": { "databaseId": "22222222-2222-4222-8222-222222222222" } },
+      { "max": { "databaseSizeBytes": 409600 }, "dimensions": { "databaseId": "44444444-4444-4444-8444-444444444444" } }
+     ]
+    }
+   ]
+  }
+ },
+ "errors": null
+}

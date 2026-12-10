@@ -1,0 +1,63 @@
+{
+ "success": true,
+ "errors": [],
+ "messages": [],
+ "result": {
+  "calculations": [
+   {
+    "alias": "first",
+    "calculation": "min",
+    "aggregates": [
+     {
+      "value": 1788949400000,
+      "count": 12,
+      "groups": [
+       {
+        "key": "$metadata.error",
+        "value": "TypeError: Cannot read properties of undefined (reading 'total')"
+       }
+      ]
+     },
+     {
+      "value": 1788951200000,
+      "count": 3,
+      "groups": [
+       {
+        "key": "$metadata.error",
+        "value": "Error: upstream timeout after 10000ms"
+       }
+      ]
+     }
+    ],
+    "series": []
+   },
+   {
+    "alias": "last",
+    "calculation": "max",
+    "aggregates": [
+     {
+      "value": 1788953000000,
+      "count": 12,
+      "groups": [
+       {
+        "key": "$metadata.error",
+        "value": "TypeError: Cannot read properties of undefined (reading 'total')"
+       }
+      ]
+     },
+     {
+      "value": 1788952400000,
+      "count": 3,
+      "groups": [
+       {
+        "key": "$metadata.error",
+        "value": "Error: upstream timeout after 10000ms"
+       }
+      ]
+     }
+    ],
+    "series": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+  "event_id": "0a1b2c3d4e5f60718293a4b5c6d7e8f9",
+  "timestamp": "2026-12-06T22:15:03.000Z",
+  "platform": "cocoa",
+  "level": "fatal",
+  "release": "com.example.app@1.3.0+42",
+  "dist": "42",
+  "environment": "production",
+  "sdk": { "name": "sentry.cocoa.react-native", "version": "9.4.1" },
+  "exception": {
+    "values": [
+      {
+        "type": "EXC_BAD_ACCESS",
+        "value": "Attempted to dereference null pointer.",
+        "thread_id": 0,
+        "mechanism": {
+          "type": "mach",
+          "handled": false,
+          "meta": { "signal": { "number": 11, "name": "SIGSEGV", "code": 0 }, "mach_exception": { "exception": 1, "name": "EXC_BAD_ACCESS" } }
+        }
+      }
+    ]
+  },
+  "threads": {
+    "values": [
+      {
+        "id": 0,
+        "crashed": true,
+        "current": true,
+        "stacktrace": {
+          "frames": [
+            { "function": "UIApplicationMain", "package": "/System/Library/PrivateFrameworks/UIKitCore.framework/UIKitCore", "instruction_addr": "0x00000001b2f4a8c4", "image_addr": "0x00000001b2c00000", "in_app": false },
+            { "package": "/private/var/containers/Bundle/Application/6F1D2C3B-0000-4000-8000-000000000001/ExampleApp.app/ExampleApp", "instruction_addr": "0x0000000104a61b20", "image_addr": "0x0000000104a50000", "in_app": true },
+            { "package": "/private/var/containers/Bundle/Application/6F1D2C3B-0000-4000-8000-000000000001/ExampleApp.app/ExampleApp", "instruction_addr": "0x0000000104a5c3f8", "image_addr": "0x0000000104a50000", "in_app": true }
+          ]
+        }
+      },
+      { "id": 1, "crashed": false, "current": false, "name": "com.apple.uikit.eventfetch-thread" }
+    ]
+  },
+  "debug_meta": {
+    "images": [
+      { "type": "macho", "debug_id": "3F2504E0-4F89-41D3-9A0C-0305E82C3301", "image_addr": "0x0000000104a50000", "image_size": 4194304, "code_file": "/private/var/containers/Bundle/Application/6F1D2C3B-0000-4000-8000-000000000001/ExampleApp.app/ExampleApp" }
+    ]
+  },
+  "contexts": {
+    "device": { "family": "iOS", "model": "iPhone15,2", "arch": "arm64e" },
+    "os": { "name": "iOS", "version": "18.2", "build": "22C152" }
+  },
+  "user": { "id": "u_8812" }
+}

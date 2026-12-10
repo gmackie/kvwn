@@ -1,0 +1,276 @@
+{
+  "success": true,
+  "errors": [],
+  "messages": [],
+  "result": {
+    "events": {
+      "events": [
+        {
+          "source": {
+            "level": "info",
+            "msg": "GET / 200",
+            "ts": "2026-01-01T02:05:17.114Z",
+            "app": "unknown",
+            "method": "GET",
+            "path": "/",
+            "component": "middleware",
+            "traceId": "00000000000000000000000000000004",
+            "status": 200,
+            "latencyMs": 0
+          },
+          "dataset": "cloudflare-workers",
+          "timestamp": 1767233117114,
+          "$workers": {
+            "truncated": false,
+            "scriptName": "demo-shop",
+            "scriptVersion": {
+              "id": "a110103a-0000-4000-8000-000000000001"
+            },
+            "eventType": "fetch",
+            "executionModel": "stateless",
+            "requestId": "00000000000000000000000000000027",
+            "event": {
+              "request": {
+                "method": "GET",
+                "url": "https://demo-shop.example.com/",
+                "path": "/"
+              }
+            },
+            "traceId": "00000000000000000000000000000025",
+            "spanId": "0000000000000005"
+          },
+          "$metadata": {
+            "id": "01M240SX920000000000000001",
+            "requestId": "00000000000000000000000000000027",
+            "rayId": "000000000000002b",
+            "traceId": "00000000000000000000000000000004",
+            "spanId": "0000000000000005",
+            "trigger": "GET /",
+            "service": "demo-shop",
+            "level": "info",
+            "message": "GET / 200",
+            "account": "acc_test",
+            "type": "cf-worker",
+            "origin": "fetch"
+          }
+        },
+        {
+          "source": {
+            "level": "info",
+            "message": "GET https://demo-shop.example.com/"
+          },
+          "dataset": "cloudflare-workers",
+          "timestamp": 1767233118756,
+          "$workers": {
+            "truncated": false,
+            "event": {
+              "request": {
+                "cf": {
+                  "colo": "YYZ",
+                  "country": "CA",
+                  "httpProtocol": "HTTP/1.1"
+                },
+                "headers": {
+                  "user-agent": "kvwn-test"
+                },
+                "method": "GET",
+                "url": "https://demo-shop.example.com/"
+              },
+              "path": "/",
+              "response": {
+                "status": 200
+              }
+            },
+            "scriptName": "demo-shop",
+            "scriptVersion": {
+              "id": "a110103a-0000-4000-8000-000000000001"
+            },
+            "eventType": "fetch",
+            "executionModel": "stateless",
+            "requestId": "00000000000000000000000000000027",
+            "traceId": "00000000000000000000000000000025",
+            "outcome": "ok",
+            "wallTimeMs": 2746,
+            "cpuTimeMs": 2052
+          },
+          "$metadata": {
+            "id": "01M240SYWC0000000000000008",
+            "requestId": "00000000000000000000000000000027",
+            "rayId": "000000000000002b",
+            "traceId": "00000000000000000000000000000025",
+            "trigger": "GET /",
+            "service": "demo-shop",
+            "level": "info",
+            "message": "GET https://demo-shop.example.com/",
+            "account": "acc_test",
+            "type": "cf-worker-event",
+            "origin": "fetch"
+          }
+        },
+        {
+          "source": {
+            "level": "info",
+            "message": "GET https://demo-shop.example.com/api/health"
+          },
+          "dataset": "cloudflare-workers",
+          "timestamp": 1767240494126,
+          "$workers": {
+            "truncated": false,
+            "event": {
+              "request": {
+                "cf": {
+                  "colo": "PDX",
+                  "country": "US",
+                  "httpProtocol": "HTTP/2"
+                },
+                "headers": {
+                  "user-agent": "kvwn-test"
+                },
+                "method": "GET",
+                "url": "https://demo-shop.example.com/api/health"
+              },
+              "path": "/api/health",
+              "response": {
+                "status": 200
+              }
+            },
+            "scriptName": "demo-shop",
+            "scriptVersion": {
+              "id": "a110103a-0000-4000-8000-000000000001"
+            },
+            "eventType": "fetch",
+            "executionModel": "stateless",
+            "requestId": "0000000000000000000000000000000a",
+            "traceId": "0000000000000000000000000000001d",
+            "outcome": "ok",
+            "wallTimeMs": 530,
+            "cpuTimeMs": 23
+          },
+          "$metadata": {
+            "id": "01M247V1CP0000000000000004",
+            "requestId": "0000000000000000000000000000000a",
+            "rayId": "000000000000002e",
+            "traceId": "0000000000000000000000000000001d",
+            "trigger": "GET /api/health",
+            "service": "demo-shop",
+            "level": "info",
+            "message": "GET https://demo-shop.example.com/api/health",
+            "account": "acc_test",
+            "type": "cf-worker-event",
+            "origin": "fetch"
+          }
+        },
+        {
+          "source": {
+            "level": "info",
+            "message": "GET https://demo-shop.example.com/api/health"
+          },
+          "dataset": "cloudflare-workers",
+          "timestamp": 1767240430718,
+          "$workers": {
+            "truncated": false,
+            "event": {
+              "request": {
+                "cf": {
+                  "colo": "PDX",
+                  "country": "US",
+                  "httpProtocol": "HTTP/2"
+                },
+                "headers": {
+                  "user-agent": "kvwn-test"
+                },
+                "method": "GET",
+                "url": "https://demo-shop.example.com/api/health"
+              },
+              "path": "/api/health",
+              "response": {
+                "status": 200
+              }
+            },
+            "scriptName": "demo-shop",
+            "scriptVersion": {
+              "id": "a110103a-0000-4000-8000-000000000001"
+            },
+            "eventType": "fetch",
+            "executionModel": "stateless",
+            "requestId": "00000000000000000000000000000039",
+            "traceId": "0000000000000000000000000000003b",
+            "outcome": "ok",
+            "wallTimeMs": 483,
+            "cpuTimeMs": 22
+          },
+          "$metadata": {
+            "id": "01M247S3F60000000000000004",
+            "requestId": "00000000000000000000000000000039",
+            "rayId": "000000000000002d",
+            "traceId": "0000000000000000000000000000003b",
+            "trigger": "GET /api/health",
+            "service": "demo-shop",
+            "level": "info",
+            "message": "GET https://demo-shop.example.com/api/health",
+            "account": "acc_test",
+            "type": "cf-worker-event",
+            "origin": "fetch"
+          }
+        },
+        {
+          "source": {
+            "level": "info",
+            "message": "GET https://demo-shop.example.com/api/health"
+          },
+          "dataset": "cloudflare-workers",
+          "timestamp": 1767239800799,
+          "$workers": {
+            "truncated": false,
+            "event": {
+              "request": {
+                "cf": {
+                  "colo": "PDX",
+                  "country": "US",
+                  "httpProtocol": "HTTP/2"
+                },
+                "headers": {
+                  "user-agent": "kvwn-test"
+                },
+                "method": "GET",
+                "url": "https://demo-shop.example.com/api/health"
+              },
+              "path": "/api/health",
+              "response": {
+                "status": 200
+              }
+            },
+            "scriptName": "demo-shop",
+            "scriptVersion": {
+              "id": "a110103a-0000-4000-8000-000000000001"
+            },
+            "eventType": "fetch",
+            "executionModel": "stateless",
+            "requestId": "0000000000000000000000000000003e",
+            "traceId": "0000000000000000000000000000000b",
+            "outcome": "ok",
+            "wallTimeMs": 19,
+            "cpuTimeMs": 14
+          },
+          "$metadata": {
+            "id": "01M2475WA70000000000000004",
+            "requestId": "0000000000000000000000000000003e",
+            "rayId": "000000000000002c",
+            "traceId": "0000000000000000000000000000000b",
+            "trigger": "GET /api/health",
+            "service": "demo-shop",
+            "level": "info",
+            "message": "GET https://demo-shop.example.com/api/health",
+            "account": "acc_test",
+            "type": "cf-worker-event",
+            "origin": "fetch"
+          }
+        }
+      ],
+      "count": 5
+    },
+    "run": {
+      "id": "example-events"
+    }
+  }
+}

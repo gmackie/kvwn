@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.wrangler/
+*.log
+.DS_Store
+
+# gstack browse reports and state
+.gstack/
+
+# Local secrets for `wrangler dev`
+.dev.vars
+
+# Account-specific deployment config. Start from the local Wrangler config.
+/apps/station/wrangler.deploy.jsonc
+.dev.vars.*
+.env
+.env.*

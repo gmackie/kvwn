@@ -1,0 +1,88 @@
+{
+ "data": {
+  "viewer": {
+   "accounts": [
+    {
+     "queueMessageOperationsAdaptiveGroups": [
+      {
+       "count": 2130,
+       "avg": {
+        "lagTime": 7800,
+        "retryCount": 0
+       },
+       "sum": {
+        "bytes": 1402000
+       },
+       "dimensions": {
+        "queueId": "aaaa1111aaaa1111aaaa1111aaaa1111",
+        "actionType": "DeleteMessage",
+        "outcome": "success"
+       }
+      },
+      {
+       "count": 2116,
+       "avg": {
+        "lagTime": 7641,
+        "retryCount": 0
+       },
+       "sum": {
+        "bytes": 1413000
+       },
+       "dimensions": {
+        "queueId": "aaaa1111aaaa1111aaaa1111aaaa1111",
+        "actionType": "ReadMessage",
+        "outcome": null
+       }
+      },
+      {
+       "count": 2050,
+       "avg": {
+        "lagTime": 0,
+        "retryCount": 0
+       },
+       "sum": {
+        "bytes": 1405000
+       },
+       "dimensions": {
+        "queueId": "aaaa1111aaaa1111aaaa1111aaaa1111",
+        "actionType": "WriteMessage",
+        "outcome": null
+       }
+      },
+      {
+       "count": 40,
+       "avg": {
+        "lagTime": 557350,
+        "retryCount": 2
+       },
+       "sum": {
+        "bytes": 1200
+       },
+       "dimensions": {
+        "queueId": "bbbb2222bbbb2222bbbb2222bbbb2222",
+        "actionType": "ReadMessage",
+        "outcome": null
+       }
+      },
+      {
+       "count": 6,
+       "avg": {
+        "lagTime": 0,
+        "retryCount": 0
+       },
+       "sum": {
+        "bytes": 180
+       },
+       "dimensions": {
+        "queueId": "bbbb2222bbbb2222bbbb2222bbbb2222",
+        "actionType": "DeleteMessage",
+        "outcome": "dlq"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "errors": null
+}
